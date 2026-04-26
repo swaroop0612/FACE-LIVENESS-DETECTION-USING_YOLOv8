@@ -57,7 +57,7 @@ python main.py
 
 <h2 style="color:#14213D;">👤 Author</h2>
 <ul>
-  <li><strong>GitHub:</strong> <a href="https://github.com/Ravuri-Jeetu" style="color:#14213D;">@Ravuri-Jeetu</a></li>
+  <li><strong>GitHub:</strong> <a href="https://github.com/swaroop0612" style="color:#14213D;">@swaroop0612</a></li>
 </ul>
 
 ---
